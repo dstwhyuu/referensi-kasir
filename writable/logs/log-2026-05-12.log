@@ -1,0 +1,540 @@
+DEBUG - 2026-05-12 01:37:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 01:37:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-05-12 01:37:43 --> User admin (admin) logged in at 2026-05-12 01:37:43
+DEBUG - 2026-05-12 01:37:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-05-12 01:37:44 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\admin\dashboard\index.php on line 54.
+ 1 APPPATH\Views\admin\dashboard\index.php(54): number_format(null, 0, ',', '.')
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\laragon\\www\\casirku\\app\\Views\\admin\\dashboard\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/dashboard/index', [], true)
+ 5 APPPATH\Controllers\Admin\Dashboard.php(46): view('admin/dashboard/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Dashboard->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Dashboard))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-05-12 01:37:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-05-12 01:37:50 --> User admin logged out at 2026-05-12 01:37:50
+DEBUG - 2026-05-12 01:37:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:22 --> Shift validation - Date: 12-05-2026, Time: 07:58:22, Hour: 07, Shift: 1
+DEBUG - 2026-05-12 07:58:22 --> Shift 1 (1) result: ACTIVE
+DEBUG - 2026-05-12 07:58:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-05-12 07:58:22 --> User kasir1 (kasir) logged in at 2026-05-12 07:58:22
+DEBUG - 2026-05-12 07:58:22 --> Shift validation - Date: 12-05-2026, Time: 07:58:22, Hour: 07, Shift: 1
+DEBUG - 2026-05-12 07:58:22 --> Shift 1 (1) result: ACTIVE
+DEBUG - 2026-05-12 07:58:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-05-12 07:58:22 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\kasir\dashboard\index.php on line 116.
+ 1 APPPATH\Views\kasir\dashboard\index.php(116): number_format(null, 0, ',', '.')
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\laragon\\www\\casirku\\app\\Views\\kasir\\dashboard\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('kasir/dashboard/index', [], true)
+ 5 APPPATH\Controllers\Kasir\Dashboard.php(59): view('kasir/dashboard/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Kasir\Dashboard->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kasir\Dashboard))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-05-12 07:58:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:46 --> Data diterima - Cart: 5 items, Total: 78000, Bayar: 100000
+DEBUG - 2026-05-12 07:58:46 --> Data transaksi: Array
+(
+    [kode_transaksi] => TRX-20260512075846
+    [kode_kasir] => 38
+    [total] => 78000
+    [bayar] => 100000
+    [kembalian] => 22000
+    [shift] => 1
+)
+
+DEBUG - 2026-05-12 07:58:46 --> Transaksi utama berhasil disimpan: TRX-20260512075846
+DEBUG - 2026-05-12 07:58:46 --> Menyimpan detail: Array
+(
+    [kode_transaksi] => TRX-20260512075846
+    [kode_produk] => 15
+    [qty] => 4
+    [harga] => 4000
+    [subtotal] => 16000
+)
+
+DEBUG - 2026-05-12 07:58:46 --> Stok produk 15 berhasil diupdate dari 9 menjadi 5
+DEBUG - 2026-05-12 07:58:46 --> Menyimpan detail: Array
+(
+    [kode_transaksi] => TRX-20260512075846
+    [kode_produk] => 30
+    [qty] => 2
+    [harga] => 7000
+    [subtotal] => 14000
+)
+
+DEBUG - 2026-05-12 07:58:46 --> Stok produk 30 berhasil diupdate dari 52 menjadi 50
+DEBUG - 2026-05-12 07:58:46 --> Menyimpan detail: Array
+(
+    [kode_transaksi] => TRX-20260512075846
+    [kode_produk] => 22
+    [qty] => 2
+    [harga] => 5000
+    [subtotal] => 10000
+)
+
+DEBUG - 2026-05-12 07:58:46 --> Stok produk 22 berhasil diupdate dari 164 menjadi 162
+DEBUG - 2026-05-12 07:58:46 --> Menyimpan detail: Array
+(
+    [kode_transaksi] => TRX-20260512075846
+    [kode_produk] => 19
+    [qty] => 2
+    [harga] => 7000
+    [subtotal] => 14000
+)
+
+DEBUG - 2026-05-12 07:58:46 --> Stok produk 19 berhasil diupdate dari 82 menjadi 80
+DEBUG - 2026-05-12 07:58:46 --> Menyimpan detail: Array
+(
+    [kode_transaksi] => TRX-20260512075846
+    [kode_produk] => 20
+    [qty] => 4
+    [harga] => 6000
+    [subtotal] => 24000
+)
+
+DEBUG - 2026-05-12 07:58:46 --> Stok produk 20 berhasil diupdate dari 110 menjadi 106
+DEBUG - 2026-05-12 07:58:46 --> Transaksi berhasil diselesaikan: TRX-20260512075846
+DEBUG - 2026-05-12 07:58:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:58:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:33 --> Data diterima - Cart: 4 items, Total: 56000, Bayar: 100000
+DEBUG - 2026-05-12 07:59:33 --> Data transaksi: Array
+(
+    [kode_transaksi] => TRX-20260512075933
+    [kode_kasir] => 38
+    [total] => 56000
+    [bayar] => 100000
+    [kembalian] => 44000
+    [shift] => 1
+)
+
+DEBUG - 2026-05-12 07:59:33 --> Transaksi utama berhasil disimpan: TRX-20260512075933
+DEBUG - 2026-05-12 07:59:33 --> Menyimpan detail: Array
+(
+    [kode_transaksi] => TRX-20260512075933
+    [kode_produk] => 15
+    [qty] => 2
+    [harga] => 4000
+    [subtotal] => 8000
+)
+
+DEBUG - 2026-05-12 07:59:33 --> Stok produk 15 berhasil diupdate dari 5 menjadi 3
+DEBUG - 2026-05-12 07:59:33 --> Menyimpan detail: Array
+(
+    [kode_transaksi] => TRX-20260512075933
+    [kode_produk] => 30
+    [qty] => 3
+    [harga] => 7000
+    [subtotal] => 21000
+)
+
+DEBUG - 2026-05-12 07:59:33 --> Stok produk 30 berhasil diupdate dari 50 menjadi 47
+DEBUG - 2026-05-12 07:59:33 --> Menyimpan detail: Array
+(
+    [kode_transaksi] => TRX-20260512075933
+    [kode_produk] => 22
+    [qty] => 3
+    [harga] => 5000
+    [subtotal] => 15000
+)
+
+DEBUG - 2026-05-12 07:59:33 --> Stok produk 22 berhasil diupdate dari 162 menjadi 159
+DEBUG - 2026-05-12 07:59:33 --> Menyimpan detail: Array
+(
+    [kode_transaksi] => TRX-20260512075933
+    [kode_produk] => 20
+    [qty] => 2
+    [harga] => 6000
+    [subtotal] => 12000
+)
+
+DEBUG - 2026-05-12 07:59:33 --> Stok produk 20 berhasil diupdate dari 106 menjadi 104
+DEBUG - 2026-05-12 07:59:33 --> Transaksi berhasil diselesaikan: TRX-20260512075933
+DEBUG - 2026-05-12 07:59:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:49 --> Data diterima - Cart: 4 items, Total: 39000, Bayar: 50000
+DEBUG - 2026-05-12 07:59:49 --> Data transaksi: Array
+(
+    [kode_transaksi] => TRX-20260512075949
+    [kode_kasir] => 38
+    [total] => 39000
+    [bayar] => 50000
+    [kembalian] => 11000
+    [shift] => 1
+)
+
+DEBUG - 2026-05-12 07:59:49 --> Transaksi utama berhasil disimpan: TRX-20260512075949
+DEBUG - 2026-05-12 07:59:49 --> Menyimpan detail: Array
+(
+    [kode_transaksi] => TRX-20260512075949
+    [kode_produk] => 30
+    [qty] => 2
+    [harga] => 7000
+    [subtotal] => 14000
+)
+
+DEBUG - 2026-05-12 07:59:49 --> Stok produk 30 berhasil diupdate dari 47 menjadi 45
+DEBUG - 2026-05-12 07:59:49 --> Menyimpan detail: Array
+(
+    [kode_transaksi] => TRX-20260512075949
+    [kode_produk] => 15
+    [qty] => 2
+    [harga] => 4000
+    [subtotal] => 8000
+)
+
+DEBUG - 2026-05-12 07:59:49 --> Stok produk 15 berhasil diupdate dari 3 menjadi 1
+DEBUG - 2026-05-12 07:59:49 --> Menyimpan detail: Array
+(
+    [kode_transaksi] => TRX-20260512075949
+    [kode_produk] => 22
+    [qty] => 1
+    [harga] => 5000
+    [subtotal] => 5000
+)
+
+DEBUG - 2026-05-12 07:59:49 --> Stok produk 22 berhasil diupdate dari 159 menjadi 158
+DEBUG - 2026-05-12 07:59:49 --> Menyimpan detail: Array
+(
+    [kode_transaksi] => TRX-20260512075949
+    [kode_produk] => 20
+    [qty] => 2
+    [harga] => 6000
+    [subtotal] => 12000
+)
+
+DEBUG - 2026-05-12 07:59:49 --> Stok produk 20 berhasil diupdate dari 104 menjadi 102
+DEBUG - 2026-05-12 07:59:49 --> Transaksi berhasil diselesaikan: TRX-20260512075949
+DEBUG - 2026-05-12 07:59:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 07:59:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:24 --> Data diterima - Cart: 5 items, Total: 122000, Bayar: 200000
+DEBUG - 2026-05-12 08:00:24 --> Data transaksi: Array
+(
+    [kode_transaksi] => TRX-20260512080024
+    [kode_kasir] => 38
+    [total] => 122000
+    [bayar] => 200000
+    [kembalian] => 78000
+    [shift] => 1
+)
+
+DEBUG - 2026-05-12 08:00:24 --> Transaksi utama berhasil disimpan: TRX-20260512080024
+DEBUG - 2026-05-12 08:00:24 --> Menyimpan detail: Array
+(
+    [kode_transaksi] => TRX-20260512080024
+    [kode_produk] => 15
+    [qty] => 1
+    [harga] => 4000
+    [subtotal] => 4000
+)
+
+DEBUG - 2026-05-12 08:00:24 --> Stok produk 15 berhasil diupdate dari 1 menjadi 0
+DEBUG - 2026-05-12 08:00:24 --> Menyimpan detail: Array
+(
+    [kode_transaksi] => TRX-20260512080024
+    [kode_produk] => 30
+    [qty] => 8
+    [harga] => 7000
+    [subtotal] => 56000
+)
+
+DEBUG - 2026-05-12 08:00:24 --> Stok produk 30 berhasil diupdate dari 45 menjadi 37
+DEBUG - 2026-05-12 08:00:24 --> Menyimpan detail: Array
+(
+    [kode_transaksi] => TRX-20260512080024
+    [kode_produk] => 22
+    [qty] => 1
+    [harga] => 5000
+    [subtotal] => 5000
+)
+
+DEBUG - 2026-05-12 08:00:24 --> Stok produk 22 berhasil diupdate dari 158 menjadi 157
+DEBUG - 2026-05-12 08:00:24 --> Menyimpan detail: Array
+(
+    [kode_transaksi] => TRX-20260512080024
+    [kode_produk] => 19
+    [qty] => 3
+    [harga] => 7000
+    [subtotal] => 21000
+)
+
+DEBUG - 2026-05-12 08:00:24 --> Stok produk 19 berhasil diupdate dari 80 menjadi 77
+DEBUG - 2026-05-12 08:00:24 --> Menyimpan detail: Array
+(
+    [kode_transaksi] => TRX-20260512080024
+    [kode_produk] => 20
+    [qty] => 6
+    [harga] => 6000
+    [subtotal] => 36000
+)
+
+DEBUG - 2026-05-12 08:00:24 --> Stok produk 20 berhasil diupdate dari 102 menjadi 96
+DEBUG - 2026-05-12 08:00:24 --> Transaksi berhasil diselesaikan: TRX-20260512080024
+DEBUG - 2026-05-12 08:00:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-05-12 08:00:36 --> User kasir1 logged out at 2026-05-12 08:00:36
+DEBUG - 2026-05-12 08:00:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:53 --> Shift validation - Date: 12-05-2026, Time: 08:00:53, Hour: 08, Shift: 1
+DEBUG - 2026-05-12 08:00:53 --> Shift 1 (1) result: ACTIVE
+DEBUG - 2026-05-12 08:00:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-05-12 08:00:53 --> User kasir1 (kasir) logged in at 2026-05-12 08:00:53
+DEBUG - 2026-05-12 08:00:53 --> Shift validation - Date: 12-05-2026, Time: 08:00:53, Hour: 08, Shift: 1
+DEBUG - 2026-05-12 08:00:53 --> Shift 1 (1) result: ACTIVE
+DEBUG - 2026-05-12 08:00:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:00:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:01:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:01:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:01:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:01:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:01:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:01:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:01:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:01:09 --> Data diterima - Cart: 1 items, Total: 42000, Bayar: 50000
+DEBUG - 2026-05-12 08:01:09 --> Data transaksi: Array
+(
+    [kode_transaksi] => TRX-20260512080109
+    [kode_kasir] => 38
+    [total] => 42000
+    [bayar] => 50000
+    [kembalian] => 8000
+    [shift] => 1
+)
+
+DEBUG - 2026-05-12 08:01:09 --> Transaksi utama berhasil disimpan: TRX-20260512080109
+DEBUG - 2026-05-12 08:01:09 --> Menyimpan detail: Array
+(
+    [kode_transaksi] => TRX-20260512080109
+    [kode_produk] => 30
+    [qty] => 6
+    [harga] => 7000
+    [subtotal] => 42000
+)
+
+DEBUG - 2026-05-12 08:01:09 --> Stok produk 30 berhasil diupdate dari 37 menjadi 31
+DEBUG - 2026-05-12 08:01:09 --> Transaksi berhasil diselesaikan: TRX-20260512080109
+DEBUG - 2026-05-12 08:01:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:01:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:01:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:01:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:01:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:01:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:01:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:01:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:01:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:01:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:01:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:01:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:01:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:01:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:01:33 --> Data diterima - Cart: 3 items, Total: 67000, Bayar: 70000
+DEBUG - 2026-05-12 08:01:33 --> Data transaksi: Array
+(
+    [kode_transaksi] => TRX-20260512080133
+    [kode_kasir] => 38
+    [total] => 67000
+    [bayar] => 70000
+    [kembalian] => 3000
+    [shift] => 1
+)
+
+DEBUG - 2026-05-12 08:01:33 --> Transaksi utama berhasil disimpan: TRX-20260512080133
+DEBUG - 2026-05-12 08:01:33 --> Menyimpan detail: Array
+(
+    [kode_transaksi] => TRX-20260512080133
+    [kode_produk] => 20
+    [qty] => 4
+    [harga] => 6000
+    [subtotal] => 24000
+)
+
+DEBUG - 2026-05-12 08:01:33 --> Stok produk 20 berhasil diupdate dari 96 menjadi 92
+DEBUG - 2026-05-12 08:01:33 --> Menyimpan detail: Array
+(
+    [kode_transaksi] => TRX-20260512080133
+    [kode_produk] => 19
+    [qty] => 4
+    [harga] => 7000
+    [subtotal] => 28000
+)
+
+DEBUG - 2026-05-12 08:01:33 --> Stok produk 19 berhasil diupdate dari 77 menjadi 73
+DEBUG - 2026-05-12 08:01:33 --> Menyimpan detail: Array
+(
+    [kode_transaksi] => TRX-20260512080133
+    [kode_produk] => 22
+    [qty] => 3
+    [harga] => 5000
+    [subtotal] => 15000
+)
+
+DEBUG - 2026-05-12 08:01:33 --> Stok produk 22 berhasil diupdate dari 157 menjadi 154
+DEBUG - 2026-05-12 08:01:33 --> Transaksi berhasil diselesaikan: TRX-20260512080133
+DEBUG - 2026-05-12 08:01:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:01:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:01:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:01:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:01:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:02:02 --> Shift validation - Date: 12-05-2026, Time: 08:02:02, Hour: 08, Shift: 2
+DEBUG - 2026-05-12 08:02:02 --> Shift 2 (2) result: INACTIVE
+DEBUG - 2026-05-12 08:02:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:02:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:02:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-05-12 08:02:09 --> User admin (admin) logged in at 2026-05-12 08:02:09
+DEBUG - 2026-05-12 08:02:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:02:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:02:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:02:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:02:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:02:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:02:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:02:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:25:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:29:12 --> Shift validation - Date: 12-05-2026, Time: 08:29:12, Hour: 08, Shift: 2
+DEBUG - 2026-05-12 08:29:12 --> Shift 2 (2) result: INACTIVE
+DEBUG - 2026-05-12 08:29:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:29:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 08:45:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 09:31:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-05-12 09:31:27 --> User admin (admin) logged in at 2026-05-12 09:31:27
+DEBUG - 2026-05-12 09:31:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 09:32:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-05-12 09:32:05 --> User admin logged out at 2026-05-12 09:32:05
+DEBUG - 2026-05-12 09:32:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 09:32:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 09:32:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 09:32:39 --> Registration validation errors: Array
+(
+    [Username] => Username sudah digunakan, silakan pilih username lain.
+)
+
+DEBUG - 2026-05-12 09:32:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-12 10:31:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

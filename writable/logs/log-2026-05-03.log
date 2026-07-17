@@ -1,0 +1,62 @@
+DEBUG - 2026-05-03 21:46:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-03 21:46:11 --> Shift validation - Date: 03-05-2026, Time: 21:46:11, Hour: 21, Shift: 1
+DEBUG - 2026-05-03 21:46:11 --> Shift 1 (1) result: INACTIVE
+DEBUG - 2026-05-03 21:46:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-03 21:46:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-03 21:49:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-03 22:10:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-03 22:10:53 --> Registration validation errors: Array
+(
+    [Username] => Username sudah digunakan, silakan pilih username lain.
+)
+
+DEBUG - 2026-05-03 22:10:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-03 22:25:33 --> Shift validation - Date: 03-05-2026, Time: 22:25:33, Hour: 22, Shift: 2
+DEBUG - 2026-05-03 22:25:33 --> Shift 2 (2) result: ACTIVE
+DEBUG - 2026-05-03 22:25:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-05-03 22:25:33 --> New user registered: kacir (kasir)
+DEBUG - 2026-05-03 22:25:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-03 22:25:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-03 22:26:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-03 22:26:26 --> Registration validation errors: Array
+(
+    [Password] => Password minimal 6 karakter
+)
+
+DEBUG - 2026-05-03 22:26:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-03 22:26:26 --> Registration validation errors: Array
+(
+    [Password] => Password minimal 6 karakter
+)
+
+DEBUG - 2026-05-03 22:26:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-03 22:26:26 --> Registration validation errors: Array
+(
+    [Password] => Password minimal 6 karakter
+)
+
+DEBUG - 2026-05-03 22:26:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-03 22:26:26 --> Registration validation errors: Array
+(
+    [Password] => Password minimal 6 karakter
+)
+
+DEBUG - 2026-05-03 22:26:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-03 22:33:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-05-03 22:33:43 --> New user registered: kasirrrr (admin)
+DEBUG - 2026-05-03 22:33:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-03 22:38:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-03 22:38:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-03 22:38:59 --> Registration validation errors: Array
+(
+    [Username] => Username minimal 3 karakter
+)
+
+DEBUG - 2026-05-03 22:38:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-03 23:52:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-03 23:52:44 --> Registration validation errors: Array
+(
+    [Username] => Username maksimal 100 karakter
+)
+
+DEBUG - 2026-05-03 23:52:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
