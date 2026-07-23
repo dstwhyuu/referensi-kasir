@@ -27,6 +27,14 @@ public function store()
     $total     = $json->total ?? 0;
     $bayar     = $json->bayar ?? 0;
     $kembalian = $json->kembalian ?? 0;
+    $metodePembayaran = $json->metode_pembayaran ?? 'tunai';
+
+    if (!in_array($metodePembayaran, ['tunai', 'qris'])) {
+        return $this->response->setStatusCode(400)->setJSON([
+            'success' => false,
+            'message' => 'Metode pembayaran tidak valid'
+        ]);
+    }
 
     if (empty($cart)) {
         return $this->response->setStatusCode(400)->setJSON([
@@ -65,12 +73,13 @@ public function store()
 
     try {  
         $db->table('tbtransaksi')->insert([
-            'kode_transaksi' => $kodeTransaksi,
-            'kode_kasir'     => $user['kode_login'],
-            'total'          => $total,
-            'bayar'          => $bayar,
-            'kembalian'      => $kembalian,
-            'shift'          => $shiftUntukTransaksi,
+            'kode_transaksi'     => $kodeTransaksi,
+            'kode_kasir'         => $user['kode_login'],
+            'total'              => $total,
+            'bayar'              => $bayar,
+            'kembalian'          => $kembalian,
+            'shift'              => $shiftUntukTransaksi,
+            'metode_pembayaran'  => $metodePembayaran,
         ]);
 
         foreach ($cart as $item) {

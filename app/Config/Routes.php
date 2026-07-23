@@ -180,5 +180,10 @@ $routes->group('api', function ($routes) {
         $routes->post('logout', 'Api\AuthApi::logout');
         $routes->get('produk', 'Api\ProdukApi::index');
         $routes->post('transaksi', 'Api\TransaksiApi::store');
+        $routes->get('riwayat-transaksi', 'Api\RiwayatApi::index');
+        $routes->get('riwayat-transaksi/detail/(:any)', 'Api\RiwayatApi::detail/$1');
+        $routes->get('shift-kas/aktif', 'Api\ShiftKasApi::aktif');
+        $routes->post('shift-kas/buka', 'Api\ShiftKasApi::buka');
+        $routes->post('shift-kas/tutup', 'Api\ShiftKasApi::tutup');
     });
 });
